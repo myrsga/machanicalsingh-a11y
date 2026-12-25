@@ -2,6 +2,7 @@ const { app, BrowserWindow, ipcMain, Menu } = require("electron");
 const path = require("path");
 
 let mainWindow;
+// Windows 8/8.1 and Windows 10 legacy-compatible desktop build.
 
 function createWindow() {
   mainWindow = new BrowserWindow({
